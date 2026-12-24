@@ -1,0 +1,13 @@
+# Test harness build output
+tests/TestRunner.exe
+
+# Local backups and replacement binaries
+EpisodeOrganizer.old.exe
+EpisodeOrganizer.new.exe
+*.old.exe
+*.new.exe
+
+# IDE / user files
+.vs/
+*.user
+*.suo
